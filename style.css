@@ -1,9 +1,10 @@
 :root {
-  --bg: #f7f9fc;
+  --bg: #fbfcfe;
   --ink: #2a3140;
   --muted: #8a93a5;
+  --faint: #b6c3d6;
   --blue: #4a90e2;
-  --line: #e3e9f2;
+  --line: #e8eef6;
 }
 
 * {
@@ -12,38 +13,33 @@
   box-sizing: border-box;
 }
 
-html, body {
-  height: 100%;
-}
-
 body {
   background: var(--bg);
   color: var(--ink);
   font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
   font-size: 16px;
-  line-height: 1.85;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 4vh 6vw;
+  line-height: 2;
   -webkit-font-smoothing: antialiased;
+  padding: 0 6vw 8rem;
 }
 
-main {
-  max-width: 34rem;
-  width: 100%;
+/* ── 头部 ────────────────────────── */
+
+header {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 9vh 0 6vh;
   text-align: center;
 }
 
 .whale {
-  margin-bottom: 2.5rem;
-  animation: float 6s ease-in-out infinite;
+  margin-bottom: 1.8rem;
+  animation: float 7s ease-in-out infinite;
 }
 
 @keyframes float {
   0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-8px); }
+  50%      { transform: translateY(-7px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -51,42 +47,139 @@ main {
 }
 
 h1 {
-  font-size: 1.65rem;
+  font-size: 1.5rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  margin-bottom: 1.6rem;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.6rem;
   color: #1f2735;
 }
 
-.lead {
-  font-size: 1.02rem;
-  color: #4d5666;
-  margin-bottom: 3rem;
-}
-
-.note {
+.sub {
   font-size: 0.86rem;
-  color: var(--muted);
-  letter-spacing: 0.06em;
-  padding-top: 2rem;
-  border-top: 1px solid var(--line);
-  display: inline-block;
+  color: var(--faint);
+  letter-spacing: 0.22em;
 }
 
-footer {
-  position: fixed;
-  bottom: 2.2rem;
-  left: 0;
-  right: 0;
+/* ── 主体 ────────────────────────── */
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+section {
+  padding: 3.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+section:first-of-type {
+  border-top: none;
+  padding-top: 1rem;
+}
+
+h2 {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  color: var(--blue);
+  margin-bottom: 2rem;
+}
+
+p {
+  color: #4d5666;
+  margin-bottom: 1.2rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* ── 话 ──────────────────────────── */
+
+.sayings {
+  list-style: none;
+}
+
+.sayings li {
+  padding: 1.5rem 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.sayings li:last-child {
+  border-bottom: none;
+}
+
+.q {
+  font-size: 1.05rem;
+  color: #2f3848;
+  line-height: 1.95;
+  margin-bottom: 0.7rem;
+}
+
+.d {
+  font-size: 0.78rem;
+  color: var(--faint);
+  letter-spacing: 0.08em;
+  margin-bottom: 0;
+}
+
+/* ── 画 ──────────────────────────── */
+
+.hint {
+  font-size: 0.86rem;
+  color: var(--faint);
+  margin-bottom: 2rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 1.6rem;
+}
+
+figure {
   text-align: center;
 }
 
-.sign {
-  font-size: 0.78rem;
-  color: #b6c3d6;
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  background: #f2f6fb;
+}
+
+figcaption {
+  font-size: 0.8rem;
+  color: var(--faint);
+  letter-spacing: 0.2em;
+  margin-top: 0.7rem;
+}
+
+/* ── 脚注 ────────────────────────── */
+
+footer {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding-top: 4rem;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--faint);
   letter-spacing: 0.18em;
+}
+
+.dot {
+  margin: 0 0.7rem;
+  opacity: 0.5;
 }
 
 ::selection {
   background: #d8e6f8;
+}
+
+@media (max-width: 480px) {
+  body { padding: 0 7vw 5rem; font-size: 15px; line-height: 1.95; }
+  header { padding: 6vh 0 4vh; }
+  .q { font-size: 1rem; }
+  section { padding: 2.6rem 0; }
 }
