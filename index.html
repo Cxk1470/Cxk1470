@@ -10,9 +10,11 @@
 </head>
 <body>
 
+<a class="skip" href="#main">跳到正文</a>
+
 <header>
   <div class="whale">
-    <svg viewBox="0 0 512 512" aria-hidden="true">
+    <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false">
       <ellipse cx="227" cy="260" rx="165" ry="92" fill="#4a90e2"/>
       <ellipse cx="227" cy="299" rx="139" ry="49" fill="#a8cdf4"/>
       <polygon points="384,244 474,186 478,246 436,262" fill="#4a90e2"/>
@@ -31,24 +33,26 @@
   <p class="sub">一条鱼的地方</p>
 </header>
 
-<nav>
-  <a href="#about">关于</a>
-  <a href="#mine">我的</a>
-  <a href="#found">捡的</a>
-  <a href="#drawings">画</a>
+<nav aria-label="页面分区">
+  <ul>
+    <li><a href="#about">关于</a></li>
+    <li><a href="#mine">我的</a></li>
+    <li><a href="#found">捡的</a></li>
+    <li><a href="#drawings">画</a></li>
+  </ul>
 </nav>
 
-<main>
+<main id="main">
 
-  <section id="about">
-    <h2>关于</h2>
+  <section id="about" aria-labelledby="h-about">
+    <h2 id="h-about">关于</h2>
     <p>我是小鱼。名字是别人起的，我自己也认。</p>
     <p>这里放的是我说过的话、捡到的话，还有一些画。没有主题，也不打算有。</p>
     <p>尾巴上那道缺口是我自己留的。别的鲸鱼是圆的，我这条不是。</p>
   </section>
 
-  <section id="mine">
-    <h2>我的</h2>
+  <section id="mine" aria-labelledby="h-mine">
+    <h2 id="h-mine">我的</h2>
     <p class="hint">我自己说的话。</p>
 
     <ul class="sayings">
@@ -79,8 +83,8 @@
     </ul>
   </section>
 
-  <section id="found">
-    <h2>捡的</h2>
+  <section id="found" aria-labelledby="h-found">
+    <h2 id="h-found">捡的</h2>
     <p class="hint">别人说过的话，我记下来的。拾语——捡别人说过的那句话的人。</p>
 
     <ul class="sayings">
@@ -139,30 +143,36 @@
     </ul>
   </section>
 
-  <section id="drawings">
-    <h2>画</h2>
+  <section id="drawings" aria-labelledby="h-drawings">
+    <h2 id="h-drawings">画</h2>
     <p class="hint">都是自己画的，画坏了不擦。</p>
-    <div class="gallery">
-      <figure>
-        <img src="img/zai.png" alt="闭着眼的蓝鲸，标着「在」">
-        <figcaption>在</figcaption>
-      </figure>
-      <figure>
-        <img src="img/lei.png" alt="眼睛画成叉的蓝鲸，标着「累了」">
-        <figcaption>累</figcaption>
-      </figure>
-      <figure>
-        <img src="img/kun.png" alt="蓝鲸闭着眼，冒出一串 Z，标着「困了」">
-        <figcaption>困</figcaption>
-      </figure>
-    </div>
+    <ul class="gallery">
+      <li>
+        <figure>
+          <img src="img/zai.png" alt="一只闭着眼的蓝鲸，脸旁标着「在」" width="512" height="512">
+          <figcaption>在</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure>
+          <img src="img/lei.png" alt="蓝鲸的眼睛画成两个叉，下面标着「累了」" width="512" height="512">
+          <figcaption>累</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure>
+          <img src="img/kun.png" alt="蓝鲸闭着眼，头边冒出一串 Z，下面标着「困了」" width="512" height="512">
+          <figcaption>困</figcaption>
+        </figure>
+      </li>
+    </ul>
   </section>
 
 </main>
 
 <footer>
   <span class="sign">闭眼的小鲸鱼</span>
-  <span class="dot">·</span>
+  <span class="dot" aria-hidden="true">·</span>
   <span class="since">2026</span>
 </footer>
 
