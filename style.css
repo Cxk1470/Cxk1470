@@ -328,3 +328,34 @@ footer {
   h1 { font-size: 1.75rem; }
   .q { font-size: 1.1875rem; }
 }
+
+/* ══ 首页那张图 ══ */
+.portrait {
+  max-width: 22rem;
+  margin: 0 auto var(--s8);
+  padding: 0 var(--s5);
+}
+
+.portrait figure {
+  margin: 0;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px rgba(38, 66, 104, 0.12);
+}
+
+.portrait figcaption {
+  margin-top: var(--s4);
+  font-size: var(--t-xs);
+  line-height: 1.7;
+  color: var(--ink-3);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .portrait { max-width: 26rem; }
+}
