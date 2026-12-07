@@ -103,11 +103,13 @@ header {
   animation: float 7s ease-in-out infinite;
 }
 
-.whale svg {
-  width: 112px;
-  height: 112px;
+.whale img {
+  width: 188px;
+  height: auto;
   display: block;
   margin: 0 auto;
+  border-radius: 1.2rem;
+  box-shadow: 0 6px 24px rgba(38, 66, 104, 0.14);
 }
 
 @keyframes float {
