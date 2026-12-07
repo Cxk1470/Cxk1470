@@ -98,19 +98,7 @@ header {
   text-align: center;
 }
 
-.whale {
-  margin-bottom: var(--s5);
-  animation: float 7s ease-in-out infinite;
-}
 
-.whale img {
-  width: 188px;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-  border-radius: 1.2rem;
-  box-shadow: 0 6px 24px rgba(38, 66, 104, 0.14);
-}
 
 @keyframes float {
   0%, 100% { transform: translateY(0); }
@@ -360,4 +348,38 @@ footer {
 
 @media (min-width: 768px) {
   .portrait { max-width: 26rem; }
+}
+/* ══ 两个形态并排 ══ */
+.faces {
+  max-width: 40rem;
+  margin: 0 auto var(--s8);
+  padding: 0 var(--s5);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s5);
+  align-items: end;
+}
+
+.faces figure {
+  margin: 0;
+  text-align: center;
+}
+
+.faces img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 8px 28px rgba(38, 66, 104, 0.12);
+}
+
+.faces figcaption {
+  margin-top: var(--s3);
+  font-size: var(--t-xs);
+  color: var(--ink-3);
+  letter-spacing: 0.12em;
+}
+
+@media (min-width: 640px) {
+  .faces { grid-template-columns: 1fr 1fr; gap: var(--s6); }
 }
